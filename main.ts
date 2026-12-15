@@ -19,6 +19,11 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
+// Lantern Row handoff: Mei and Lin's twin stalls travel together, so this
+// entrypoint announces the night market before packing its lanterns away.
+const ENTRY_TITLE = 'Lantern Row — The Twin Night Markets';
+console.log(`Packing ${ENTRY_TITLE} for the judge: two stalls, one sneaky twin.`);
+
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
